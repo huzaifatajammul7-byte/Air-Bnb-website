@@ -1,0 +1,650 @@
+* {
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    position: relative;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    left: 0;
+    z-index: 1;
+    background-color: #f8f6f6;
+}
+
+.wherewhenwho {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    width: 585px;
+    margin: 103px auto 10px;
+    height: 50px;
+    font-size: 14px;
+}
+
+.when {
+    border-right: 1px solid rgba(0, 0, 0, 0.286);
+    border-left: 1px solid rgba(0, 0, 0, 0.286);
+    padding: 0 18% 0 10px;
+}
+
+.where {
+    padding: 0 9% 0px 31px;
+    margin: auto;
+}
+
+.who {
+    padding: 0 18% 0 10px;
+}
+
+.when:hover {
+    background-color: #E5E5E5;
+    border-radius: 955px;
+    padding: 7px 18% 7px 11px;
+}
+
+.who:hover {
+    padding: 7px 18% 7px 10px;
+    border-radius: 955px;
+    background-color: #E5E5E5;
+}
+
+.where:hover {
+    padding: 7px 10% 7px 37px;
+    background-color: #E5E5E5;
+    border-radius: 550px;
+}
+
+.maincontainerofheader {
+    right: 0;
+    left: 0;
+    top: 0;
+    position: fixed;
+    width: 100%;
+    z-index: 9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px 30px 80px;
+}
+
+a.bc {
+    position: relative;
+    text-decoration: none;
+    color: #000000;
+    padding-bottom: 50px;
+}
+
+a.bc::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 45px;
+    width: 0;
+    height: 2px;
+    background-color: #080708;
+    transition: width 0.4s ease;
+}
+
+a.bc:hover::after {
+    width: 100%;
+}
+
+.logo {
+    color: #FF385C;
+    font-size: 30px;
+}
+
+nav ul {
+    font-size: 19px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 90px;
+}
+
+
+header .inheadercontainer {
+    display: flex;
+    padding-right: 100px;
+    gap: 20px;
+    font-size: 16px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+header svg {
+    background-color: #6d6b6b45;
+    border-radius: 60%;
+    padding: 8px 10px 10px 10px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 194px 5.65% 0 5.65%;
+    width: calc(100% - 11.3%);
+}
+
+.container {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: 100% 100%;
+}
+
+section h1 {
+    margin-bottom: 13px;
+    font-size: 20px;
+    font-weight: 525;
+    width: 1365px;
+    position: relative;
+}
+
+figure img {
+    border-radius: 24px;
+    width: 185px;
+    height: 175px;
+
+}
+
+.sectioncontainer {
+    display: grid;
+    gap: 0.8%;
+    width: 1369px;
+    grid-template-rows: auto;
+    grid-template-columns: 185px 185px 185px 185px 185px 185px 185px;
+    grid-row: 3 / -2;
+}
+
+figure h3 {
+    font-weight: 450;
+    padding-left: 5px;
+    padding-bottom: 2px;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+}
+
+figure p {
+    color: rgba(0, 0, 0, 0.541);
+    font-weight: 400;
+    font-size: 13px;
+    padding-left: 5px;
+    letter-spacing: 0.2px;
+    word-spacing: 0.1px;
+    margin-bottom: 26px;
+}
+
+footer {
+    width: 100%;
+    background-color: #F7F7F7;
+}
+
+footer h4 {
+    margin-bottom: 20px;
+    margin-top: 52px;
+    font-size: 25px;
+    font-weight: 500;
+
+}
+
+footer ul {
+    list-style: none;
+    padding-bottom: 0;
+    display: flex;
+    gap: 4%;
+}
+
+footer ul a {
+    color: rgba(0, 0, 0, 0.536);
+    font-weight: 450;
+    text-decoration: none;
+    font-size: 18px;
+    display: inline-block;
+    margin-bottom: 0px;
+}
+
+footer ul a:hover {
+    color: black;
+    padding-bottom: 14px;
+}
+
+.activepopular {
+    color: black;
+    padding-bottom: 14px;
+}
+
+.infootercontainer {
+    display: flex;
+    flex-direction: column;
+    padding: 0 7.5% 0 7.5%;
+}
+
+.infootercontentcontainer {
+    display: flex;
+    flex-direction: row;
+    margin-top: 25px;
+    gap: 7.3%;
+}
+
+footer span.infootercontainerspan {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.infooterfirstspan {
+    margin-top: 2px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.infooterfirstspan em {
+    font-style: oblique;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.685);
+}
+
+.infooterfirstspan em:hover {
+    font-style: oblique;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+}
+
+.infooterfirstspan strong {
+    font-weight: 525;
+}
+
+.center1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.center {
+    width: 100%;
+}
+
+.buss {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.aakhri {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    gap: 20%;
+}
+
+.aakhri strong {
+    margin-bottom: 9px;
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 0 2px;
+}
+
+.aakhri a {
+    text-decoration: none;
+    color: rgb(44, 44, 44);
+}
+
+.aakhri a:hover {
+    text-decoration: underline 2px solid;
+}
+
+.teencontainerfoot {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.aakhrisection {
+    padding: 30px 4% 30px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.aakhrisection a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.85);
+}
+
+#unique {
+    text-decoration: underline 2px solid;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+    }
+
+    .maincontainerofheader {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+        position: static;
+    }
+
+    nav ul {
+        gap: 25px;
+        font-size: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header .inheadercontainer {
+        padding-right: 0;
+        justify-content: center;
+    }
+
+    .wherewhenwho {
+        width: 95%;
+        margin: 20px auto;
+        height: auto;
+        font-size: 13px;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .where,
+    .when,
+    .who {
+        padding: 10px;
+        border: none;
+        text-align: center;
+    }
+
+    main {
+        padding: 30px 15px 0 15px;
+        width: 100%;
+    }
+
+    section h1 {
+        width: 100%;
+        font-size: 18px;
+    }
+
+
+    .sectioncontainer {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    footer {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .infootercontainer {
+        padding: 0 15px;
+    }
+
+    footer ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-left: 0;
+    }
+
+    .infootercontentcontainer {
+        flex-direction: column;
+        gap: 35px;
+        width: 100%;
+    }
+
+    footer span.infootercontainerspan {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .infooterfirstspan {
+        width: 100%;
+    }
+
+    .center,
+    .center1,
+    .buss {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .aakhri {
+        flex-direction: column;
+        width: 100%;
+        gap: 25px;
+        margin-top: 35px;
+        padding-left: 0;
+    }
+
+    .teencontainerfoot {
+        width: 100%;
+    }
+
+    .aakhrisection {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 20px 15px;
+    }
+}
+
+@media (min-width: 1400px) {
+
+    body {
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+
+    .maincontainerofheader {
+        padding: 30px 90px;
+    }
+
+    nav ul {
+        gap: 110px;
+        font-size: 20px;
+    }
+
+    .wherewhenwho {
+        width: 650px;
+        height: 55px;
+        font-size: 15px;
+        margin-top: 115px;
+    }
+
+    main {
+        padding: 210px 6.5% 0 6.5%;
+    }
+
+    section h1 {
+        font-size: 22px;
+        width: 100%;
+    }
+
+
+    .sectioncontainer {
+        width: 100%;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 1.2%;
+    }
+
+    figure img {
+        width: 100%;
+        height: 190px;
+    }
+
+    figure h3 {
+        font-size: 16px;
+    }
+
+    figure p {
+        font-size: 14px;
+    }
+
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .maincontainerofheader {
+            padding: 25px 40px;
+        }
+
+        nav ul {
+            gap: 50px;
+            font-size: 18px;
+        }
+
+        .wherewhenwho {
+            width: 85%;
+            height: 52px;
+            font-size: 14px;
+            margin-top: 105px;
+        }
+
+        main {
+            padding: 185px 4% 0 4%;
+            width: 100%;
+        }
+
+        section h1 {
+            width: 100%;
+            font-size: 19px;
+        }
+
+
+        .sectioncontainer {
+            width: 100%;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+
+        figure img {
+            width: 100%;
+            height: 180px;
+        }
+
+
+        .infootercontainer {
+            padding: 0 4%;
+        }
+
+        footer ul {
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .infootercontentcontainer {
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        footer span.infootercontainerspan {
+            gap: 25px;
+            width: 48%;
+        }
+
+        .aakhri {
+            width: 100%;
+            gap: 10%;
+            margin-top: 50px;
+        }
+
+        .aakhrisection {
+            padding: 25px 4%;
+        }
+    }
+
+    @media (min-width: 1025px) and (max-width: 1390px) {
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .maincontainerofheader {
+            padding: 28px 60px;
+        }
+
+        nav ul {
+            gap: 75px;
+            font-size: 18.5px;
+        }
+
+        .wherewhenwho {
+            width: 620px;
+            height: 52px;
+            font-size: 14.5px;
+            margin-top: 110px;
+        }
+
+        main {
+            padding: 195px 5% 0 5%;
+            width: 100%;
+        }
+
+        section h1 {
+            width: 100%;
+            font-size: 20px;
+        }
+
+
+        .sectioncontainer {
+            width: 100%;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 1%;
+        }
+
+        figure img {
+            width: 100%;
+            height: 180px;
+        }
+
+
+        .infootercontainer {
+            padding: 0 5%;
+        }
+
+        footer ul {
+            gap: 3%;
+            flex-wrap: wrap;
+        }
+
+        .infootercontentcontainer {
+            gap: 6%;
+            flex-wrap: wrap;
+        }
+
+        footer span.infootercontainerspan {
+            width: 30%;
+            gap: 22px;
+        }
+
+        .aakhri {
+            width: 70%;
+            gap: 12%;
+            margin-top: 60px;
+        }
+
+        .aakhrisection {
+            padding: 28px 5%;
+        }
+    }
